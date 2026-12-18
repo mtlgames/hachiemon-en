@@ -9,6 +9,15 @@ that build the patch.
 **Found a bug?** [Report it](../../issues/new/choose): untranslated text, typos, overflow, crashes. Attaching a savestate
 helps most.
 
+## Screenshots
+
+<p>
+  <img src="docs/screenshots/01-dialogue.png" alt="Dialogue" width="49%">
+  <img src="docs/screenshots/02-menu.png" alt="Menu" width="49%">
+  <img src="docs/screenshots/03-gameplay.png" alt="Gameplay" width="49%">
+  <img src="docs/screenshots/04-save-file.png" alt="Save file" width="49%">
+</p>
+
 ## Translation status
 
 | Part | Status |
